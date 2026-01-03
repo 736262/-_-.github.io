@@ -1,65 +1,80 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <title>ДКВСУ | UKRAINE GTA</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0b0f1a;
-            color: #fff;
-        }
-        header {
-            padding: 20px 50px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #060912;
-        }
-        nav a {
-            color: #aaa;
-            margin-left: 20px;
-            text-decoration: none;
-        }
-        nav a:hover {
-            color: #1e90ff;
-        }
-        .hero {
-            text-align: center;
-            padding: 120px 20px;
-        }
-        .hero h1 span {
-            color: #1e90ff;
-        }
-        .section {
-            padding: 60px 80px;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-        th, td {
-            padding: 12px;
-            border-bottom: 1px solid #222;
-            text-align: center;
-        }
-        th {
-            background: #11162a;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #060912;
-            color: #777;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>ДКВСУ | UKRAINE GTA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #05070f, #0b1020);
+    color: #fff;
+}
+header {
+    background: #050812;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+nav a {
+    color: #aaa;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+nav a:hover {
+    color: #1e90ff;
+}
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+.hero h2 {
+    font-size: 46px;
+    margin-bottom: 10px;
+}
+.hero span {
+    color: #1e90ff;
+}
+.section {
+    padding: 70px 80px;
+}
+.section h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #1e253f;
+    text-align: center;
+}
+th {
+    background: #0e1430;
+}
+footer {
+    background: #050812;
+    padding: 20px;
+    text-align: center;
+    color: #777;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h2>ДКВСУ</h2>
+    <h1>ДКВСУ</h1>
     <nav>
         <a href="#about">Про нас</a>
         <a href="#players">Гравці</a>
@@ -69,20 +84,20 @@
 </header>
 
 <section class="hero">
-    <h1>Державна кримінально-<span>виконавча служба</span><br>України</h1>
-    <p>Офіційна фракція UKRAINE GTA</p>
+    <h2>Державна кримінально-<br><span>виконавча служба</span><br>України</h2>
+    <p>Офіційний сайт фракції UKRAINE GTA</p>
 </section>
 
 <section class="section" id="about">
-    <h2>Про нас</h2>
+    <h3>Про нас</h3>
     <p>
-        ДКВСУ — це структура, що забезпечує порядок, дисципліну та контроль
-        у системі виконання покарань на сервері UKRAINE GTA.
+        ДКВСУ — це силова структура, яка відповідає за порядок,
+        дисципліну та контроль у пенітенціарній системі на сервері UKRAINE GTA.
     </p>
 </section>
 
 <section class="section" id="players">
-    <h2>Склад (гравці)</h2>
+    <h3>Склад (гравці)</h3>
     <table>
         <tr>
             <th>ID</th>
@@ -91,14 +106,14 @@
             <th>Посада</th>
         </tr>
         <tr>
-            <td>12543</td>
-            <td>Ivan_Koval</td>
+            <td>12451</td>
+            <td>Oleksandr_Koval</td>
             <td>Сержант</td>
             <td>Охорона</td>
         </tr>
         <tr>
-            <td>98231</td>
-            <td>Oleh_Melnyk</td>
+            <td>89321</td>
+            <td>Andrii_Melnyk</td>
             <td>Лейтенант</td>
             <td>Інструктор</td>
         </tr>
@@ -106,7 +121,7 @@
 </section>
 
 <section class="section" id="ranks">
-    <h2>Звання</h2>
+    <h3>Звання</h3>
     <ul>
         <li>Рядовий</li>
         <li>Сержант</li>
@@ -117,9 +132,9 @@
 </section>
 
 <section class="section" id="stats">
-    <h2>Статистика</h2>
-    <p>👮‍♂️ Кількість гравців: 24</p>
-    <p>🏢 Активних підрозділів: 4</p>
+    <h3>Статистика</h3>
+    <p>👮‍♂️ Кількість гравців: 18</p>
+    <p>🏢 Підрозділів: 3</p>
 </section>
 
 <footer>

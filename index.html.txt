@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ДКВСУ | UKRAINE GTA</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0f1a;
+            color: #fff;
+        }
+        header {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #060912;
+        }
+        nav a {
+            color: #aaa;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            color: #1e90ff;
+        }
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .hero h1 span {
+            color: #1e90ff;
+        }
+        .section {
+            padding: 60px 80px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #222;
+            text-align: center;
+        }
+        th {
+            background: #11162a;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #060912;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>ДКВСУ</h2>
+    <nav>
+        <a href="#about">Про нас</a>
+        <a href="#players">Гравці</a>
+        <a href="#ranks">Звання</a>
+        <a href="#stats">Статистика</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Державна кримінально-<span>виконавча служба</span><br>України</h1>
+    <p>Офіційна фракція UKRAINE GTA</p>
+</section>
+
+<section class="section" id="about">
+    <h2>Про нас</h2>
+    <p>
+        ДКВСУ — це структура, що забезпечує порядок, дисципліну та контроль
+        у системі виконання покарань на сервері UKRAINE GTA.
+    </p>
+</section>
+
+<section class="section" id="players">
+    <h2>Склад (гравці)</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Нікнейм</th>
+            <th>Звання</th>
+            <th>Посада</th>
+        </tr>
+        <tr>
+            <td>12543</td>
+            <td>Ivan_Koval</td>
+            <td>Сержант</td>
+            <td>Охорона</td>
+        </tr>
+        <tr>
+            <td>98231</td>
+            <td>Oleh_Melnyk</td>
+            <td>Лейтенант</td>
+            <td>Інструктор</td>
+        </tr>
+    </table>
+</section>
+
+<section class="section" id="ranks">
+    <h2>Звання</h2>
+    <ul>
+        <li>Рядовий</li>
+        <li>Сержант</li>
+        <li>Лейтенант</li>
+        <li>Капітан</li>
+        <li>Полковник</li>
+    </ul>
+</section>
+
+<section class="section" id="stats">
+    <h2>Статистика</h2>
+    <p>👮‍♂️ Кількість гравців: 24</p>
+    <p>🏢 Активних підрозділів: 4</p>
+</section>
+
+<footer>
+    © 2026 ДКВСУ | UKRAINE GTA
+</footer>
+
+</body>
+</html>
